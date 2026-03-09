@@ -1,0 +1,5 @@
+data/
+brain.db/
+venv/
+__pycache__/
+notebooks/
