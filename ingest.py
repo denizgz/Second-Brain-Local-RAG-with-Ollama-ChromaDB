@@ -73,7 +73,7 @@ try:
         images = convert_from_path(
             pdf_path, 
             dpi=dpi, 
-            poppler_path=r"E:\miab\poppler-25.12.0\Library\bin"
+            poppler_path=r"C:\Users\miab\poppler-26.02.0\Library\bin"
         )
         image_paths = []
         

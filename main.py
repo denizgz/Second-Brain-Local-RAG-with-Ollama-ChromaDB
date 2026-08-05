@@ -42,7 +42,7 @@ else:
 print("\nSecond Brain is ready. Type your question or exit to quit.\n")
 
 while True:
-    user_input = input("Aks a question: ")
+    user_input = input("Ask a question: ")
     if user_input == "exit":
         break
     response = create_chat(collection, user_input)
